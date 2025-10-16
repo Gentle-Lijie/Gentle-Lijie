@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi there, I am Gentle-Lijie! 👋
 
-<!--
-**Gentle-Lijie/Gentle-Lijie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Gentle-Lijie&theme=dracula&include_all_commits=true&show_icons=true)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Gentle-Lijie&theme=dracula)
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Gentle-Lijie&theme=dracula)
+
+---
+
+### About me
+- Nickname: Gentle-Lijie
+- I am a student in the School of Computer Science at the University of Nottingham Ningbo China (UNNC).
+
+
+### Connect
+Mail: [scylz12@nottingham.edu.cn](mailto:scylz12@nottingham.edu.cn)
+
+
+
+![Trophy](https://github-profile-trophy.vercel.app/?username=Gentle-Lijie)
