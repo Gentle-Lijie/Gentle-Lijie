@@ -1,11 +1,16 @@
 ## Hi there, I am Gentle-Lijie! 👋
 
+<p align="center" >
+<img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gentle-Lijie&theme=monokai" width="96%" style="margin:10px 0; border-radius:8px;">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Gentle-Lijie&theme=dracula&include_all_commits=true&show_icons=true)
+  <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Gentle-Lijie&theme=monokai" width="48%" style="margin:10px; border-radius:8px;">
+  <img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Gentle-Lijie&theme=monokai" width="48%" style="margin:10px; border-radius:8px;">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Gentle-Lijie&theme=dracula)
+  <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=Gentle-Lijie&theme=monokai" width="48%" style="margin:10px; border-radius:8px;">
+  <img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Gentle-Lijie&theme=monokai&utcOffset=8" width="48%" style="margin:10px; border-radius:8px;">
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Gentle-Lijie&theme=dracula)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Gentle-Lijie&theme=monokai" width="96%" style="margin:10px 0; border-radius:8px; border:none">
+</p>
 
 ---
 
@@ -13,10 +18,5 @@
 - Nickname: Gentle-Lijie
 - I am a student in the School of Computer Science at the University of Nottingham Ningbo China (UNNC).
 
-
 ### Connect
-Mail: [scylz12@nottingham.edu.cn](mailto:scylz12@nottingham.edu.cn)
-
-
-
-![Trophy](https://github-profile-trophy.vercel.app/?username=Gentle-Lijie)
+Mail: [3442242644@qq.com](mailto:3442242644@qq.com)
